@@ -49,7 +49,7 @@ Individual packages may have their own prerequisites; consult their package mani
 
 Never commit credentials or private wallet material. `.env.example` documents configuration names, while real credentials must be supplied through a secure local or deployment-specific mechanism. Git history and public pull requests are not secret stores. Do not connect real funds or keys to an unreviewed development build.
 
-For security-sensitive changes, verify authorization, least privilege, replay safety and fail-closed behavior. A successful build is not proof of safe trading execution.
+For security-sensitive changes, verify authorization, least privilege, replay safety and fail-closed behavior. A successful build is not proof of safe trading execution. See [SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
 ## Contributing
 
